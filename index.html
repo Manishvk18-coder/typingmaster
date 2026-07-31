@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+    <div class="top-bar">
+    <button id="themeBtn">
+        🌙 Dark Mode
+    </button>
+</div>
+
+    <h1><i class="fa-solid fa-keyboard"></i> Typing Speed Test</h1>
+
+    <p class="subtitle">
+        Improve your typing speed with real-time statistics.
+    </p>
+
+    <!-- Settings -->
+    <div class="settings">
+
+        <div>
+            <label>Difficulty</label>
+            <select id="difficulty">
+                <option>Easy</option>
+                <option>Medium</option>
+                <option>Hard</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Time</label>
+            <select id="time">
+                <option>30</option>
+                <option selected>60</option>
+                <option>120</option>
+            </select>
+        </div>
+
+    </div>
+    <div class="progress-container">
+    <div id="progressBar"></div>
+</div>
+
+    <!-- Paragraph -->
+    <div class="paragraph-box">
+        <p id="paragraph">
+            Click the Start Test button to begin your typing journey.
+        </p>
+    </div>
+
+    <!-- Typing Area -->
+    <textarea
+        id="input"
+        placeholder="Start typing here..."
+        disabled>
+    </textarea>
+
+    <!-- Stats -->
+    <div class="stats">
+
+        <div class="card">
+            <h3>WPM</h3>
+            <span id="wpm">0</span>
+        </div>
+        <div class="card">
+            <h3>CPM</h3>
+            <span id="cpm">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Accuracy</h3>
+            <span id="accuracy">100%</span>
+        </div>
+
+        <div class="card">
+            <h3>Mistakes</h3>
+            <span id="mistakes">0</span>
+        </div>
+
+        <div class="card">
+            <h3>Time Left</h3>
+            <span id="timer">60</span>
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+
+        <button id="startBtn">
+            <i class="fa-solid fa-play"></i>
+            Start Test
+        </button>
+
+        <button id="restartBtn">
+            <i class="fa-solid fa-rotate-right"></i>
+            Restart
+        </button>
+
+    </div>
+    <div id="resultBox" class="result-box">
+
+    <h2>🎉 Test Completed</h2>
+
+    <p><strong>WPM:</strong> <span id="finalWpm"></span></p>
+
+    <p><strong>Accuracy:</strong> <span id="finalAccuracy"></span></p>
+
+    <p><strong>CPM:</strong> <span id="finalCpm"></span></p>
+
+    <p><strong>Rating:</strong> <span id="rating"></span></p>
+
+    <p><strong>Best Score:</strong> <span id="bestScore"></span></p>
+
+    <button onclick="closeResult()">
+        Close
+    </button>
+    <div class="history">
+
+    <h2>🏆 Score History</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Date</th>
+                <th>WPM</th>
+                <th>Accuracy</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="historyTable">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="words.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
